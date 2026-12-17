@@ -1,0 +1,104 @@
+# BanknoteBundle.obj - Custom UV-mapped banknote bundle box
+# Dimensions: unit cube [-0.5, 0.5] in all axes
+o BanknoteBundle
+
+# Vertices (24 vertices: 4 per face)
+# Top face (+Y)
+v -0.5  0.5  0.5
+v  0.5  0.5  0.5
+v  0.5  0.5 -0.5
+v -0.5  0.5 -0.5
+
+# Bottom face (-Y)
+v -0.5 -0.5 -0.5
+v  0.5 -0.5 -0.5
+v  0.5 -0.5  0.5
+v -0.5 -0.5  0.5
+
+# Front face (-Z)
+v -0.5 -0.5 -0.5
+v  0.5 -0.5 -0.5
+v  0.5  0.5 -0.5
+v -0.5  0.5 -0.5
+
+# Back face (+Z)
+v  0.5 -0.5  0.5
+v -0.5 -0.5  0.5
+v -0.5  0.5  0.5
+v  0.5  0.5  0.5
+
+# Left face (-X)
+v -0.5 -0.5  0.5
+v -0.5 -0.5 -0.5
+v -0.5  0.5 -0.5
+v -0.5  0.5  0.5
+
+# Right face (+X)
+v  0.5 -0.5 -0.5
+v  0.5 -0.5  0.5
+v  0.5  0.5  0.5
+v  0.5  0.5 -0.5
+
+# Texture Coordinates (vt)
+# Top face UVs (Front side bill: V from 0.527 to 0.998)
+vt 0.0 0.998
+vt 1.0 0.998
+vt 1.0 0.527
+vt 0.0 0.527
+
+# Bottom face UVs (Back side bill: V from 0.052 to 0.523)
+vt 0.0 0.523
+vt 1.0 0.523
+vt 1.0 0.052
+vt 0.0 0.052
+
+# Front face UVs (Edge: V from 0.002 to 0.048, U from 0.0 to 1.0)
+vt 0.0 0.002
+vt 1.0 0.002
+vt 1.0 0.048
+vt 0.0 0.048
+
+# Back face UVs (Edge: V from 0.002 to 0.048, U from 0.0 to 1.0)
+vt 0.0 0.002
+vt 1.0 0.002
+vt 1.0 0.048
+vt 0.0 0.048
+
+# Left face UVs (Edge short: V from 0.002 to 0.048, U from 0.0 to 0.5)
+vt 0.0 0.002
+vt 0.5 0.002
+vt 0.5 0.048
+vt 0.0 0.048
+
+# Right face UVs (Edge short: V from 0.002 to 0.048, U from 0.0 to 0.5)
+vt 0.0 0.002
+vt 0.5 0.002
+vt 0.5 0.048
+vt 0.0 0.048
+
+# Normals (vn)
+vn  0.0  1.0  0.0
+vn  0.0 -1.0  0.0
+vn  0.0  0.0 -1.0
+vn  0.0  0.0  1.0
+vn -1.0  0.0  0.0
+vn  1.0  0.0  0.0
+
+# Faces (f v/vt/vn ...)
+# Top (+Y, normal 1)
+f 1/1/1 4/4/1 3/3/1 2/2/1
+
+# Bottom (-Y, normal 2)
+f 5/5/2 8/8/2 7/7/2 6/6/2
+
+# Front (-Z, normal 3)
+f 9/9/3 10/10/3 11/11/3 12/12/3
+
+# Back (+Z, normal 4)
+f 13/13/4 14/14/4 15/15/4 16/16/4
+
+# Left (-X, normal 5)
+f 17/17/5 18/18/5 19/19/5 20/20/5
+
+# Right (+X, normal 6)
+f 21/21/6 22/22/6 23/23/6 24/24/6

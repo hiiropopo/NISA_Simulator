@@ -1,0 +1,51 @@
+# ==========================================================
+# Unity / Meta Quest (Android) プロジェクト用 .gitignore
+# ==========================================================
+
+# Unity 自動生成フォルダ
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+
+# Android / IL2CPP / Burst ビルド成果物（100MB超の大容量ファイル対策）
+*.apk
+*.aab
+*.obb
+*.unitypackage
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# IDE / Visual Studio / Rider
+/.vs/
+/.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 実験ログ・ローカル専用ファイル・秘密情報
+/ExperimentLogs/
+.backlog.env
+*.env.local
+Quest_Mirror.bat
+
+# OS 自動生成ファイル
+.DS_Store
+Thumbs.db

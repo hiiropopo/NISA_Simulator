@@ -1,0 +1,44 @@
+fileFormatVersion: 2
+guid: 8867c114959a44fa9c078852c864d0cb
+ModelImporter:
+  serializedVersion: 22203
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 0
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacy: 0
+    bakeSimulation: 0
+    resampleCurves: 1
+    animationType: 0
+    importMesh: 1
+    scaleFactor: 1
+    meshCompression: 0
+    isReadable: 0
+    keepQuads: 0
+    weldVertices: 0
+    bakeAxisConversion: 0
+    importBlendShapes: 0
+    importCameras: 0
+    importLights: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshOptimizationFlags: -1
+    addColliders: 0
+  importVisibility: 0
+  importBlendShapeNormals: 0
+  normalCalculationMode: 4
+  importNormals: 1
+  importTangents: 1
+  normalSmoothAngle: 60
+  splitTangentsAcrossUV: 1
+  generateSecondaryUV: 0
+  useFileUnits: 1
+  keepQuads: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
